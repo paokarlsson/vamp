@@ -11,7 +11,8 @@ barnet som aldrig spelat till jazzpianisten, och *Fritt spel* låter vem som
 helst improvisera över bandet.
 
 Hela prototypen är **en fil, noll beroenden** — också bilden: klubben, staden,
-flygeln och bandet ritas i koden, utan en enda bildfil. Öppna `index.html` i en
+flygeln och bandet ritas i koden, utan en enda bildfil. (Undantaget är appikonen
+i `icons/`, som webbläsaren behöver som fil för att Vamp ska gå att installera.) Öppna `index.html` i en
 webbläsare, anslut ett MIDI-keyboard och tryck *Spela*. Utan MIDI går det att
 spela på datorns tangentbord.
 
@@ -678,4 +679,12 @@ index.html                    hela prototypen: teori, motor, ljud, MIDI, bild, s
 compose.yaml                  utvecklingsserver med live reload (docker compose up)
 .github/workflows/pages.yml   deploy till GitHub Pages vid push till main
 README.md                     den här filen
+manifest.webmanifest          gör Vamp installerbar som webapp
+sw.js                         service worker: nätverk först, cache som reserv, så att Vamp startar utan nät
+icons/                        appikonen: tre pianotangenter i en loop av guld (SVG, maskerbar variant, PNG)
 ```
+
+Vamp går att installera som webapp (Chrome, Edge, Safari: *Lägg till på
+hemskärmen*). Service workern hämtar alltid från nätet först och sparar svaren,
+så den installerade appen startar också utan nät. Höj `CACHE` i `sw.js` när
+listan över förcachade filer ändras. PNG-ikonerna renderas från SVG-filerna.

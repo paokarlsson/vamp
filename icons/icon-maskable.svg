@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Maskerbar variant av icon.svg: bakgrunden fyller rutan och motivet ryms i säkerhetszonen (radie 0,4 × 512). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#17212c" />
+      <stop offset="1" stop-color="#080b10" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)" />
+  <g transform="translate(256 256) scale(0.86) translate(-256 -256)">
+    <path d="M344.0 103.6A176 176 0 1 1 168.0 103.6" fill="none" stroke="#f6c96e" stroke-width="40" stroke-linecap="round" />
+    <path d="M206.1 81.6L136.3 68.7L182.3 148.4z" fill="#f6c96e" stroke="#f6c96e" stroke-width="8" stroke-linejoin="round" />
+    <rect x="151" y="160" width="66" height="196" rx="12" fill="#f3ece0" /><rect x="223" y="160" width="66" height="196" rx="12" fill="#f3ece0" /><rect x="295" y="160" width="66" height="196" rx="12" fill="#f3ece0" />
+    <rect x="199" y="148" width="42" height="122" rx="8" fill="#080b10" /><rect x="271" y="148" width="42" height="122" rx="8" fill="#080b10" />
+  </g>
+</svg>
